@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Jersey Store</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- TOP BAR -->
+<!-- ========================= -->
+
+<div class="top-bar">
+
+    <p>
+        🚚 FREE DELIVERY IN NIGERIA ON ORDERS ABOVE ₦50,000
+    </p>
+
+</div>
+
+<!-- ========================= -->
+<!-- HEADER -->
+<!-- ========================= -->
+
+<header class="header">
+
+    <div class="logo">
+
+        Elite Jersey
+
+    </div>
+
+    <nav class="navbar">
+
+        <a href="index.html">Home</a>
+
+        <a href="shop.html">Shop</a>
+
+        <a href="checkout.html">Checkout</a>
+
+        <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <div class="nav-icons">
+
+        <i class="fas fa-search"></i>
+
+        <a href="#" class="cart-icon">
+
+            <i class="fas fa-shopping-cart"></i>
+
+            <span id="cartCount" class="cart-count">
+
+                0
+
+            </span>
+
+        </a>
+
+    </div>
+
+</header>
+
+<!-- ========================= -->
+<!-- HERO -->
+<!-- ========================= -->
+
+<section class="hero fade-up">
+
+    <div class="hero-text">
+
+        <h1>
+
+            Wear Your
+
+            <span>
+
+                Passion
+
+            </span>
+
+        </h1>
+
+        <p>
+
+            Discover premium football jerseys from the world's biggest clubs and
+            national teams.
+
+            Authentic quality.
+
+            Affordable prices.
+
+            Fast delivery anywhere in Nigeria.
+
+        </p>
+
+        <a href="shop.html" class="btn">
+
+            Shop Now
+
+        </a>
+
+        <a href="#featured" class="btn">
+
+            Featured Jerseys
+
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <div class="hero-card">
+
+            <i class="fas fa-shirt fa-5x"></i>
+
+            <h2>
+
+                Premium Jerseys
+
+            </h2>
+
+            <p>
+
+                Replace this area with your best-selling jersey image.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- STATS -->
+<!-- ========================= -->
+
+<section class="features fade-up">
+
+    <div class="feature-box">
+
+        <i class="fas fa-box fa-3x"></i>
+
+        <h3>
+
+            500+
+
+        </h3>
+
+        <p>
+
+            Jerseys Sold
+
+        </p>
+
+    </div>
+
+    <div class="feature-box">
+
+        <i class="fas fa-users fa-3x"></i>
+
+        <h3>
+
+            300+
+
+        </h3>
+
+        <p>
+
+            Happy Customers
+
+        </p>
+
+    </div>
+
+    <div class="feature-box">
+
+        <i class="fas fa-truck fa-3x"></i>
+
+        <h3>
+
+            Fast Delivery
+
+        </h3>
+
+        <p>
+
+            Nationwide Shipping
+
+        </p>
+
+    </div>
+
+    <div class="feature-box">
+
+        <i class="fas fa-shield-alt fa-3x"></i>
+
+        <h3>
+
+            Secure Payment
+
+        </h3>
+
+        <p>
+
+            Safe Card Payments
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FEATURED SECTION -->
+<!-- ========================= -->
+
+<section id="featured">
+
+<h2 class="section-title">
+
+Featured
+
+<span>
+
+Jerseys
+
+</span>
+
+</h2>
+
+<div class="product-grid">
+
+<div class="product-card fade-up">
+
+<span class="badge">
+
+BEST SELLER
+
+</span>
+
+<span class="wishlist">
+
+♡
+
+</span>
+
+<img src="img/acmilan.jpeg" alt="">
+
+<h3>
+
+AC Milan Home Kit
+
+</h3>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<p>
+
+₦14,000
+
+</p>
+
+<select>
+
+<option>S</option>
+
+<option>M</option>
+
+<option>L</option>
+
+<option>XL</option>
+
+</select>
+
+<button onclick="addToCart('Ac Milan Home Kit',15000)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+<div class="product-card fade-up">
+
+<span class="badge">
+
+NEW
+
+</span>
+
+<span class="wishlist">
+
+♡
+
+</span>
+
+<img src="img/germany.jpeg" alt="">
+
+<h3>
+
+Germany Away Kit
+
+</h3>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<p>
+
+₦15,000
+
+</p>
+
+<select>
+
+<option>S</option>
+
+<option>M</option>
+
+<option>L</option>
+
+<option>XL</option>
+
+</select>
+
+<button onclick="addToCart('Germany Kit',15000)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+<!--=========================================
+SHOP BY CATEGORY
+==========================================-->
+
+<section class="categories fade-up">
+
+    <h2 class="section-title">
+
+        Shop By
+
+        <span>Category</span>
+
+    </h2>
+
+    <div class="category-grid">
+
+        <a href="shop.html" class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-futbol fa-3x"></i>
+            </div>
+
+            <h3>Premier League</h3>
+
+            <p>
+                Manchester United, Arsenal, Chelsea,
+                Liverpool, Manchester City and more.
+            </p>
+
+        </a>
+
+        <a href="shop.html" class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-trophy fa-3x"></i>
+            </div>
+
+            <h3>La Liga</h3>
+
+            <p>
+
+                Barcelona, Real Madrid,
+                Atletico Madrid and more.
+
+            </p>
+
+        </a>
+
+        <a href="shop.html" class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-flag fa-3x"></i>
+            </div>
+
+            <h3>National Teams</h3>
+
+            <p>
+
+                Portugal, Brazil,
+                England, France,
+                Argentina and more.
+
+            </p>
+
+        </a>
+
+        <a href="shop.html" class="category-card">
+
+            <div class="category-icon">
+                <i class="fas fa-star fa-3x"></i>
+            </div>
+
+            <h3>Retro Jerseys</h3>
+
+            <p>
+
+                Classic football shirts from
+                legendary seasons.
+
+            </p>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!--=========================================
+WHY CHOOSE US
+==========================================-->
+
+<section class="why-us fade-up">
+
+<h2 class="section-title">
+
+Why Shop
+
+<span>With Us?</span>
+
+</h2>
+
+<div class="why-grid">
+
+<div class="why-card">
+
+<i class="fas fa-medal fa-3x"></i>
+
+<h3>
+
+Premium Quality
+
+</h3>
+
+<p>
+
+We supply high-quality football jerseys made with durable,
+comfortable materials.
+
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fas fa-truck-fast fa-3x"></i>
+
+<h3>
+
+Fast Delivery
+
+</h3>
+
+<p>
+
+Nationwide delivery across Nigeria
+with secure packaging.
+
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fas fa-credit-card fa-3x"></i>
+
+<h3>
+
+Secure Payment
+
+</h3>
+
+<p>
+
+Safe online payment with
+Paystack and debit cards.
+
+</p>
+
+</div>
+
+<div class="why-card">
+
+<i class="fas fa-headset fa-3x"></i>
+
+<h3>
+
+24/7 Support
+
+</h3>
+
+<p>
+
+Our support team is always
+ready to help.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--=========================================
+TRENDING JERSEYS
+==========================================-->
+
+<section class="trending fade-up">
+
+<h2 class="section-title">
+
+Trending
+
+<span>This Week</span>
+
+</h2>
+
+<div class="product-grid">
+
+<div class="product-card">
+
+<span class="badge">
+
+TRENDING
+
+</span>
+
+<span class="wishlist">
+
+♡
+
+</span>
+
+<img src="img/chelsea.jpeg" alt="">
+
+<h3>
+
+Chelsea Home Kit
+
+</h3>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<p>
+
+₦13,000
+
+</p>
+
+<select>
+
+<option>S</option>
+
+<option>M</option>
+
+<option>L</option>
+
+<option>XL</option>
+
+</select>
+
+<button onclick="addToCart('Chelsea Home Kit',15000)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+<div class="product-card">
+
+<span class="badge">
+
+HOT
+
+</span>
+
+<span class="wishlist">
+
+♡
+
+</span>
+
+<img src="img/realmadrid.jpeg" alt="">
+
+<h3>
+
+Real Madrid Home Kit
+
+</h3>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<p>
+
+₦15,000
+
+</p>
+
+<select>
+
+<option>S</option>
+
+<option>M</option>
+
+<option>L</option>
+
+<option>XL</option>
+
+</select>
+
+<button onclick="addToCart('realmadrid Home Kit',15000)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+<div class="product-card">
+
+<span class="badge">
+
+HOT
+
+</span>
+
+<span class="wishlist">
+
+♡
+
+</span>
+
+<img src="img/barcelona.jpeg" alt="">
+
+<h3>
+
+Barcelona Home Kit
+
+</h3>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<p>
+
+₦13,000
+
+</p>
+
+<select>
+
+<option>S</option>
+
+<option>M</option>
+
+<option>L</option>
+
+<option>XL</option>
+
+</select>
+
+<button onclick="addToCart('Chelsea Home Kit',15000)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+<div class="product-card">
+
+<span class="badge">
+
+BEST
+
+</span>
+
+<span class="wishlist">
+
+♡
+
+</span>
+
+<img src="img/lazio.jpeg" alt="">
+
+<h3>
+
+Lazio
+
+</h3>
+
+<div class="rating">
+
+★★★★★
+
+</div>
+
+<p>
+
+₦14,000
+
+</p>
+
+<select>
+
+<option>S</option>
+
+<option>M</option>
+
+<option>L</option>
+
+<option>XL</option>
+
+</select>
+
+<button onclick="addToCart('Lazio',14000)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+</div>
+
+<div style="text-align:center; margin-top:40px;">
+
+<a href="shop.html" class="btn">
+
+View All Jerseys
+
+</a>
+
+</div>
+
+</section>
+

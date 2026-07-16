@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Elite Jersey Store | Shop</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+<!-- TOP BAR -->
+<!-- ========================= -->
+
+<div class="top-bar">
+
+    🚚 FREE DELIVERY ON ORDERS ABOVE ₦50,000
+
+</div>
+
+<!-- ========================= -->
+<!-- HEADER -->
+<!-- ========================= -->
+
+<header class="header">
+
+<div class="logo">
+
+Elite Jersey
+
+</div>
+
+<nav class="navbar">
+
+<a href="index.html">
+
+Home
+
+</a>
+
+<a href="shop.html" class="active">
+
+Shop
+
+</a>
+
+<a href="checkout.html">
+
+Checkout
+
+</a>
+
+<a href="contact.html">
+
+Contact
+
+</a>
+
+</nav>
+
+<div class="nav-icons">
+
+<i class="fas fa-search"></i>
+
+<a href="#" class="cart-icon">
+
+<i class="fas fa-shopping-cart"></i>
+
+<span id="cartCount" class="cart-count">
+
+0
+
+</span>
+
+</a>
+
+</div>
+
+</header>
+
+<!-- ========================= -->
+<!-- PAGE TITLE -->
+<!-- ========================= -->
+
+<section class="page-title fade-up">
+
+<h1>
+
+Premium Football Jerseys
+
+</h1>
+
+<p>
+
+Shop authentic club and national team jerseys at affordable prices.
+
+</p>
+
+</section>
+
+<!-- ========================= -->
+<!-- SEARCH & FILTER -->
+<!-- ========================= -->
+
+<section class="shop-controls">
+
+<input
+id="searchInput"
+type="text"
+placeholder="Search for a jersey...">
+
+<select id="leagueFilter">
+
+<option value="all">All Leagues</option>
+
+<option value="Premier League">Premier League</option>
+
+<option value="La Liga">La Liga</option>
+
+<option value="Serie A">Serie A</option>
+
+<option value="Bundesliga">Bundesliga</option>
+
+<option value="Ligue 1">Ligue 1</option>
+
+<option value="National">National Teams</option>
+
+</select>
+
+<select id="sortProducts">
+
+<option value="default">Sort By</option>
+
+<option value="az">A - Z</option>
+
+<option value="low">Price Low - High</option>
+
+<option value="high">Price High - Low</option>
+
+</select>
+
+</section>
+
+<!-- ========================= -->
+<!-- SHOP INFO -->
+<!-- ========================= -->
+
+<section class="shop-info">
+
+<div>
+
+<h2>
+
+20 Premium Jerseys
+
+</h2>
+
+<p>
+
+Fast Delivery • Secure Payment • Premium Quality
+
+</p>
+
+</div>
+
+<a href="checkout.html" class="btn">
+
+Checkout
+
+</a>
+
+</section>
+
+<!-- ========================= -->
+<!-- PRODUCT GRID -->
+<!-- ========================= -->
+
+<section class="product-grid">
+<!-- PRODUCT 9 -->
+
+<div class="product-card fade-up" data-league="Bundesliga">
+
+    <span class="badge">HOT</span>
+
+    <span class="wishlist">♡</span>
+
+    <img src="img/bayern.jpeg" alt="Bayern Munich">
+
+    <h3>Bayern Home Kit</h3>
+
+    <div class="rating">★★★★★</div>
+
+    <p>₦13,000</p>
+
+    <select>
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>XL</option>
+    </select>
+
+    <div class="product-actions">
+        <button class="quick-view">Quick View</button>
+        <button onclick="addToCart('Bayern Home Kit',13000)">
+            Add To Cart
+        </button>
+    </div>
+
+</div>
+
+<!-- PRODUCT 10 -->
+
+<div class="product-card fade-up" data-league="Ligue 1">
+
+    <span class="badge">NEW</span>
+
+    <span class="wishlist">♡</span>
+
+    <img src="img/manchester.jpeg" alt="PSG">
+
+    <h3>Manchester United Away Kit</h3>
+
+    <div class="rating">★★★★★</div>
+
+    <p>₦14,000</p>
+
+    <select>
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>XL</option>
+    </select>
+
+    <div class="product-actions">
+        <button class="quick-view">Quick View</button>
+        <button onclick="addToCart('United Away Kit',14000)">
+            Add To Cart
+        </button>
+    </div>
+
+</div>
+
+<!-- PRODUCT 11 -->
+
+<div class="product-card fade-up" data-league="Premier League">
+
+    <span class="badge">HOT</span>
+
+    <span class="wishlist">♡</span>
+
+    <img src="img/mancity.jpeg" alt="Manchester City">
+
+    <h3>Manchester City Home Kit</h3>
+
+    <div class="rating">★★★★★</div>
+
+    <p>₦13,000</p>
+
+    <select>
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>XL</option>
+    </select>
+
+    <div class="product-actions">
+        <button class="quick-view">Quick View</button>
+        <button onclick="addToCart('Manchester City Home Kit',13000)">
+            Add To Cart
+        </button>
+    </div>
+
+</div>
+
+<!-- PRODUCT 12 -->
+
+<div class="product-card fade-up" data-league="National">
+
+    <span class="badge">BEST</span>
+
+    <span class="wishlist">♡</span>
+
+    <img src="img/liverpool.jpeg" alt="Brazil">
+
+    <h3>Liverpool Home Kit</h3>
+
+    <div class="rating">★★★★★</div>
+
+    <p>₦13,000</p>
+
+    <select>
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>XL</option>
+    </select>
+
+    <div class="product-actions">
+        <button class="quick-view">Quick View</button>
+        <button onclick="addToCart('Liverpool Home Kit',13000)">
+            Add To Cart
+        </button>
+    </div>
+
+</div>
+<!-- ===========================
+PRODUCT 13
+=========================== -->
+
+<div class="product-card fade-up" data-league="National">
+
+<span class="badge">NEW</span>
+
+<span class="wishlist">♡</span>
+
+<img src="img/lazio.jpeg" alt="Argentina">
+
+<h3>Lazio Home Kit</h3>
+
+<div class="rating">★★★★★</div>
+
+<p>₦14,000</p>
+
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<div class="product-actions">
+<button class="quick-view">Quick View</button>
+<button onclick="addToCart('Lazio Home Kit',14000)">
+Add To Cart
+</button>
+</div>
+
+</div>
+
+<!-- PRODUCT 14 -->
+
+<div class="product-card fade-up" data-league="National">
+
+<span class="badge">HOT</span>
+
+<span class="wishlist">♡</span>
+
+<img src="img/lyon.jpeg" alt="France">
+
+<h3>Lyon Home Kit</h3>
+
+<div class="rating">★★★★★</div>
+
+<p>₦14,000</p>
+
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<div class="product-actions">
+<button class="quick-view">Quick View</button>
+<button onclick="addToCart('Lyon Home Kit',14000)">
+Add To Cart
+</button>
+</div>
+
+</div>
+
+<!-- PRODUCT 15 -->
+
+<div class="product-card fade-up" data-league="National">
+
+<span class="badge">BEST</span>
+
+<span class="wishlist">♡</span>
+
+<img src="img/licesterrr.jpeg" alt="England">
+
+<h3>Leicester City Away Kit</h3>
+
+<div class="rating">★★★★★</div>
+
+<p>₦14,000</p>
+
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<div class="product-actions">
+<button class="quick-view">Quick View</button>
+<button onclick="addToCart('Leicester City Away Kit',14000)">
+Add To Cart
+</button>
+</div>
+
+</div>
+
+<!-- PRODUCT 16 -->
+
+<div class="product-card fade-up" data-league="National">
+
+<span class="badge">SALE</span>
+
+<span class="wishlist">♡</span>
+
+<img src="img/celtic.jpeg" alt="Spain">
+
+<h3>Celtic Home Kit</h3>
+
+<div class="rating">★★★★★</div>
+
+<p>₦13,000</p>
+
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<div class="product-actions">
+<button class="quick-view">Quick View</button>
+<button onclick="addToCart('Celtic Home Kit',13000)">
+Add To Cart
+</button>
+</div>
+
+</div>
+
+<!-- PRODUCT 17 -->
+
+<div class="product-card fade-up" data-league="Serie A">
+
+<span class="badge">HOT</span>
+
+<span class="wishlist">♡</span>
+
+<img src="img/acmilan.jpeg" alt="AC Milan">
+
+<h3>AC Milan Home Kit</h3>
+
+<div class="rating">★★★★★</div>
+
+<p>₦14,000</p>
+
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<div class="product-actions">
+<button class="quick-view">Quick View</button>
+<button onclick="addToCart('AC Milan Home Kit',14000)">
+Add To Cart
+</button>
+</div>
+
+</div>
+
+<!-- PRODUCT 18 -->
+
+<div class="product-card fade-up" data-league="Serie A">
+
+<span class="badge">NEW</span>
+
+<span class="wishlist">♡</span>
+<img src="img/ealmadridaway.jpeg" alt="Inter Milan">
+
+<h3>Real Madrid Away Kit</h3>
+
+<div class="rating">★★★★★</div>
+
+<p>₦15,000</p>
+
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<div class="product-actions">
+<button class="quick-view">Quick View</button>
+<button onclick="addToCart('Real Madrid Away Kit',14000)">
+Add To Cart
+</button>
+</div>
+
+</div>
+
+<!-- PRODUCT 19 -->
+
+<div class="product-card fade-up" data-league="Premier League">
+
+<span class="badge">BEST</span>
+
+<span class="wishlist">♡</span>
+
+<img src="img/realmadrid.jpeg">
+
+<h3>Real Madrid Home Kit</h3>
+
+<div class="rating">★★★★★</div>
+
+<p>₦13,000</p>
+
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<div class="product-actions">
+<button class="quick-view">Quick View</button>
+<button onclick="addToCart('Real Madrid',13000)">
+Add To Cart
+</button>
+</div>
+
+</div>
+
+<!-- PRODUCT 20 -->
+
+<div class="product-card fade-up" data-league="Premier League">
+
+<span class="badge">HOT</span>
+
+<span class="wishlist">♡</span>
+
+<img src="img/feynoord.jpeg" alt="Newcastle">
+
+<h3>Feynoord</h3>
+
+<div class="rating">★★★★★</div>
+
+<p>₦13,000</p>
+
+<select>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<div class="product-actions">
+<button class="quick-view">Quick View</button>
+<button onclick="addToCart('Feynoord',13000)">
+Add To Cart
+</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+
+<h2>Get 10% OFF Your First Order</h2>
+
+<p>Subscribe to receive updates on new jersey arrivals and exclusive discounts.</p>
+
+<form>
+
+<input type="email" placeholder="Enter your email">
+
+<button type="submit">Subscribe</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-column">
+
+<h3>Elite Jersey</h3>
+
+<p>
+
+Premium football jerseys for clubs and national teams.
+
+Fast delivery across Nigeria.
+
+</p>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Quick Links</h3>
+
+<a href="index.html">Home</a>
+
+<a href="shop.html">Shop</a>
+
+<a href="checkout.html">Checkout</a>
+
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div class="footer-column">
+
+<h3>Follow Us</h3>
+
+<p><i class="fab fa-facebook"></i> Facebook</p>
+
+<p><i class="fab fa-instagram"></i> Instagram</p>
+
+<p><i class="fab fa-tiktok"></i> TikTok</p>
+
+<p><i class="fab fa-whatsapp"></i> WhatsApp</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+© 2026 Elite Jersey Store. All Rights Reserved.
+
+</div>
+
+</footer>
+
+<!-- CART DRAWER -->
+
+<div class="cart-drawer">
+
+<button class="close-cart">
+
+<i class="fas fa-times"></i>
+
+</button>
+
+<h2>Your Cart</h2>
+
+<div id="cart-items"></div>
+
+<div class="cart-total">
+
+<h3>
+
+Total:
+₦<span id="total">0</span>
+
+</h3>
+
+<button class="checkout-btn" onclick="location.href='checkout.html'">
+
+Proceed To Checkout
+
+</button>
+
+<button class="empty-cart">
+
+Empty Cart
+
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
